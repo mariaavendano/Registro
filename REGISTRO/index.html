@@ -4,16 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Registro</title>
-    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="Registro/estilo.css">
 </head>
 <body>
     <h1>Registro para la carrera 5km</h1>
     <form action="" method="post">
     <label for="name">Nombre:</label>
     <input type="text" id="name" name="name" placeholder="Ingresa tu nombre completo">
+    <span id="errorName" class="error"></span>
 
     <label for="age">Edad</label>
-    <input type="number" id="age" name="age"  min="18" max="45">
+    <input type="number" id="age" name="age"  min="18" max="45" placeholder="introduce tu edad">
+    <span id="errorAge" class="error"></span>
 
     <label for="size">Talla de playera</label>
     <select name="size" id="size">
@@ -22,17 +24,21 @@
         <option value="m">Mediana</option>
         <option value="l">Grande</option>
         <option value="xl">Extra-grande</option>
+
     </select>
 
     <label for="email">correo electronico</label>
-    <input type="email" id="email" name="email" pattern="/[a-z0-9]+[._-]*@[a-z0-9]+\.[a-z0-9]+/gm">
+    <input type="email" id="email" name="email" pattern="/[a-z0-9]+[._-]*@[a-z0-9]+\.[a-z0-9]+/gm" placeholder="Introduce tu correo electronico">
+    <span id="errorEmail" class="error"></span>
+    
 
     <label for="phone">Telefono</label>
-    <input type="phone" id="phone" name="phone" pattern="[0-9]{10}">
+    <input type="phone" id="phone" name="phone" pattern="[0-9]{10}" placeholder="introduce tu numero telefonico a 10 digitos">
+    <span id="errorPhone" class="error"></span>
 
     <button type="submit">Enviar</button>
     <button type="reset">Limpiar</button>
-
+     <script src="js/validator.js"></script>
     </form>
 </body>
 </html>
