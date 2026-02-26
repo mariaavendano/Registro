@@ -1,0 +1,13 @@
+@startuml
+title "Arquitectura de un Sistema Web"
+actor usuario as usr
+rectangle "sistema web"{
+component Servidor as S
+}
+rectangle "Navegador Web"{
+component "Cliente Web" as C 
+}
+usr <--> C
+C --> S : Peticion (Request)
+S --> C : Respuesta (Response)
+@enduml

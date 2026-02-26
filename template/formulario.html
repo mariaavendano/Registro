@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario</title>
+</head>
+<body>
+    <h1>Inscripcion a curso</h1>
+<hr>
+<h2>Datos Generales</h2>
+<form action="/recibir" method="POST">
+    Nombre(s): <input type="text">
+    <br>
+    Apellido: <input type="text">
+    <br>
+    correo: <input type="text">
+    <br>
+    Edad: <input type="number">
+    <br>
+    contraseña: <input type="password">
+    <hr>
+    <h3>Genero:</h3>
+    <br>
+    masculino <input type="radio" name="Genero">
+    <br>
+    Femenino <input type="radio" name="Genero">
+    <hr>
+    <h3>Cursos</h3>
+    <select name="curso" id="">
+     <option value="pe">Programacion Estructurada</option>
+     <option value="md">Matematicas Discretas</option>
+     <option value="pwe">Programacion de Web Estatica</option>
+     <option value="hc">Historia De La Computacion</option> 
+     </select>
+     <hr>
+     <h3>cursos aprobados</h3>
+     Taller de Literacidad <input type="checkbox" name="curso_aprob">
+     <hr>
+     Taller de matematicas <input type="checkbox" name="curso_aprob">
+     <hr>
+     Introduccion al Pensamiento Matematico <input type="checkbox" name="curso_aprob">
+     <hr>
+     sustentabilidad <input type="checkbox" name="curso_aprob">
+     
+     <hr>
+     <h3>comentarios</h3>
+     <textarea name="comentarios" id="comentarios" cols="50" rows="6"></textarea>
+     <br>
+     <button type="submit" value="Enviar" >enviar</button>
+
+    </form>
+    
+</body>
+</html>
